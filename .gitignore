@@ -1,0 +1,18 @@
+# Fichiers de build et exécutables
+*.exe
+*.o
+*.a
+*.out
+
+# Si c'est un projet Godot
+.godot/
+.import/
+export_presets.cfg
+
+# Si c'est un projet Web / Node.js
+node_modules/
+.env
+
+# Fichiers système ou de configuration lourds
+.vscode/
+*.log
